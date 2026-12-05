@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="alonized">
+  <defs>
+    <radialGradient id="g" cx="0%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#8a84e6" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#8a84e6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="160" rx="14" fill="#000"/>
+  <rect width="900" height="160" rx="14" fill="url(#g)"/>
+  <text x="48" y="94" fill="#ededed" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1">alonized</text>
+  <rect x="0.5" y="0.5" width="899" height="159" rx="14" fill="none" stroke="#fff" stroke-opacity=".06"/>
+</svg>
