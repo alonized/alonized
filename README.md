@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://alis.lol"><img src="assets/header.svg" alt="alonized" width="100%"></a>
+  <a href="https://alis.lol"><img src="assets/top.svg" alt="alonized" width="100%"></a>
 </p>
 
 <p align="center">
